@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Out-of-home (OOH)",
+  "definition": "Advertising seen outside the home. OAAA splits it into billboards, street furniture, transit and place-based formats.",
+  "section": "billboards",
+  "source_url": "https://oaaa.org/wp-content/uploads/2026/04/2025-OOH-Ad-Spend-Performance-Facts-and-Figures-FINAL.pdf"
+ },
+ {
+  "term": "DOOH",
+  "definition": "Digital out-of-home: OOH advertising shown on digital screens. It was 36% of US OOH ad sales in 2025.",
+  "section": "billboards",
+  "source_url": "https://oaaa.org/wp-content/uploads/2026/04/2025-OOH-Ad-Spend-Performance-Facts-and-Figures-FINAL.pdf"
+ },
+ {
+  "term": "Programmatic DOOH",
+  "definition": "Automated buying of digital out-of-home ad space. It made up 30% of DOOH in 2025.",
+  "section": "billboards",
+  "source_url": "https://oaaa.org/wp-content/uploads/2026/04/2025-OOH-Ad-Spend-Performance-Facts-and-Figures-FINAL.pdf"
+ },
+ {
+  "term": "Off-premise changeable message sign",
+  "definition": "FHWA's 2007 term for a digital billboard: a sign advertising something that is not on the site, with copy that changes.",
+  "section": "billboards",
+  "source_url": "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/preliminary-investigations/digital-display-safety-pi-a11y.pdf"
+ },
+ {
+  "term": "Dwell time",
+  "definition": "How long one message stays up on a digital sign before it changes. Also called message duration. State minimums generally run 4 to 10 seconds.",
+  "section": "billboards",
+  "source_url": "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/preliminary-investigations/digital-display-safety-pi-a11y.pdf"
+ },
+ {
+  "term": "Effective control",
+  "definition": "The standard of outdoor advertising control that the Highway Beautification Act required states to establish by 1968.",
+  "section": "billboards",
+  "source_url": "https://azdot.gov/about/historic-and-scenic-roads/about-the-highway-beautification-act"
+ },
+ {
+  "term": "Nonconforming sign",
+  "definition": "A sign that was lawful when built but no longer meets the rules. Under the Highway Beautification Act such signs could stay five years, and removing one means compensating its owner.",
+  "section": "billboards",
+  "source_url": "https://azdot.gov/about/historic-and-scenic-roads/about-the-highway-beautification-act"
+ },
+ {
+  "term": "Official business directional sign",
+  "definition": "Maine's state-licensed replacement for billboards under its 1977 law: up to four per business, within 10 miles.",
+  "section": "billboards",
+  "source_url": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c494.pdf"
+ },
+ {
+  "term": "Amortization",
+  "definition": "Letting an existing sign stay for a set period before it must be removed. Maine's 1977 law gave lawful signs six years.",
+  "section": "billboards",
+  "source_url": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c494.pdf"
+ },
+ {
+  "term": "Nit (cd/m²)",
+  "definition": "A unit of luminance, one candela per square meter, used to state how bright a sign face is.",
+  "section": "billboards",
+  "source_url": "https://darksky.org/app/uploads/2019/10/EMC-Guidelines-IDA2019-1.1.pdf"
+ },
+ {
+  "term": "Lighting zone (LZ0-LZ4)",
+  "definition": "Classes of setting from darkest to brightest. DarkSky ties its night limits for electronic signs to them, from 0 to 160 nits.",
+  "section": "billboards",
+  "source_url": "https://darksky.org/app/uploads/2019/10/EMC-Guidelines-IDA2019-1.1.pdf"
+ },
+ {
+  "term": "Foot-candle",
+  "definition": "A unit of illuminance, the light arriving at a point. OAAA's guideline limits a digital billboard to 0.3 foot-candles over ambient light at a set distance.",
+  "section": "billboards",
+  "source_url": "https://oaaa.org/wp-content/uploads/2026/03/OAAA-Recommended-Digital-Brightness-Guidelines_AM20260311.pdf"
+ },
+ {
+  "term": "Curfew",
+  "definition": "The hours a lit sign must be switched off. DarkSky recommends from 11 p.m. until one hour before sunrise.",
+  "section": "billboards",
+  "source_url": "https://darksky.org/resources/electronic-billboards/"
+ },
+ {
+  "term": "Deemed consent",
+  "definition": "In England, permission that 16 listed classes of advertisement have automatically, with no application needed.",
+  "section": "billboards",
+  "source_url": "https://www.gov.uk/guidance/advertisements"
+ },
+ {
+  "term": "Area of special control",
+  "definition": "An English zone with stricter control of advertisements. It needs Secretary of State approval and review at least every five years.",
+  "section": "billboards",
+  "source_url": "https://www.gov.uk/guidance/advertisements"
+ },
+ {
+  "term": "Ghost sign",
+  "definition": "A historic hand-painted advertisement or old shop sign left on a building that has since changed use.",
+  "section": "saving",
+  "source_url": "https://historicengland.org.uk/whats-new/news/help-hunt-ghost-signs-this-halloween"
+ },
+ {
+  "term": "Pending landmark",
+  "definition": "In Boston, the status a property holds after the Landmarks Commission votes to study it for designation.",
+  "section": "saving",
+  "source_url": "https://www.npr.org/sections/thetwo-way/2016/07/13/485856506/boston-considers-landmark-status-for-legendary-citgo-sign"
+ },
+ {
+  "term": "Bulletin",
+  "definition": "One of the billboard formats OAAA counts. Its year-end 2025 sheet lists 210,000 bulletin faces in the US, next to 160,000 posters.",
+  "section": "billboards",
+  "source_url": "https://oaaa.org/wp-content/uploads/2025/12/OOH-DISPLAYS-YEAR-END-2025.pdf"
+ },
+ {
+  "term": "Illegal sign",
+  "definition": "One of the two classes of prohibited sign GAO counted under the Highway Beautification Act. Unlike a nonconforming sign, it can be removed without compensation.",
+  "section": "billboards",
+  "source_url": "https://www.gao.gov/assets/150/142372.pdf"
+ },
+ {
+  "term": "Over-restoration",
+  "definition": "Repairing a historic sign so thoroughly that all evidence of its age is lost. Preservation Brief 25 warns against it.",
+  "section": "saving",
+  "source_url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-25-signs.pdf"
+ }
+]

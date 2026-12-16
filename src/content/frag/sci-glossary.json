@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Bombarding",
+  "definition": "Heating a finished tube under vacuum to drive out impurities before it is filled. The Getty puts the temperature at 233°C / 451°F.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Pumping",
+  "definition": "Filling a processed tube with noble gas to a set pressure.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Processing",
+  "definition": "The two-step finish for a bent tube: bombarding, then pumping.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Tubulation",
+  "definition": "A small tube, typically about 10 mm across, that links the unit to the pump and is tipped off with a torch after filling.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Electrode",
+  "definition": "The metal part at each end of a tube that carries current into the gas.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Cold cathode",
+  "definition": "A lamp with no heated filament. Neon is one; a household fluorescent tube is the other kind, hot cathode.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "term": "Neon transformer",
+  "definition": "Steps line voltage up to 2,000 to 15,000 volts at 15 to 60 milliamps. Comes in magnetic and electronic types.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "term": "GTO wire",
+  "definition": "High-voltage wire that links the transformer to the tubes, rated 5 to 15 kilovolts.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "term": "Phosphor",
+  "definition": "Luminescent powder on the inside of a tube that gives off color under the light and radiation from the ionized gas.",
+  "section": "neon",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Soft glass",
+  "definition": "Soda-lime or lead glass that can be bent at lower temperatures than hard glass.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Hard glass",
+  "definition": "Borosilicate glass, known for durability and resistance to temperature changes.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Crossfire burner",
+  "definition": "With the fishtail, the burner used for most angled bends and splices.",
+  "section": "basics",
+  "source_url": "https://iaeimagazine.org/magazine/features/origins-of-neon-light"
+ },
+ {
+  "term": "Ribbon burner",
+  "definition": "A long burner used for long curves.",
+  "section": "basics",
+  "source_url": "https://iaeimagazine.org/magazine/features/origins-of-neon-light"
+ },
+ {
+  "term": "Hand torch",
+  "definition": "A handheld flame for splices, tapering and electrode tipping.",
+  "section": "basics",
+  "source_url": "https://iaeimagazine.org/magazine/features/origins-of-neon-light"
+ },
+ {
+  "term": "Aging in",
+  "definition": "Running a newly made tube, for a few hours to a full day, to stabilize it before installation.",
+  "section": "basics",
+  "source_url": "https://www.getty.edu/publications/neon/glossary/"
+ },
+ {
+  "term": "Geissler tube",
+  "definition": "A glowing gas-filled glass tube run on high voltage, invented by Heinrich Geissler in 1855.",
+  "section": "before",
+  "source_url": "https://aps.org/apsnews/2015/12/neon-lights"
+ },
+ {
+  "term": "Moore tube",
+  "definition": "A nitrogen or carbon dioxide tube giving white light, built by Daniel McFarlan Moore.",
+  "section": "before",
+  "source_url": "https://aps.org/apsnews/2015/12/neon-lights"
+ },
+ {
+  "term": "Spectacular",
+  "definition": "An enormous electric sign of hundreds of bulbs wired to elaborate circuits, a form credited to O.J. Gude.",
+  "section": "before",
+  "source_url": "https://thereader.mitpress.mit.edu/the-man-who-invented-times-square-o-j-gude-and-the-birth-of-the-spectacular/"
+ },
+ {
+  "term": "Couleur Opéra",
+  "definition": "The red-and-blue neon pairing from the 1919 Paris Opera entrance.",
+  "section": "neon",
+  "source_url": "https://www.americanheritage.com/neon"
+ }
+]

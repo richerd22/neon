@@ -1,0 +1,72 @@
+{
+ "title": "The Neon: how signs light up the world - neon, sign painting, Las Vegas, Times Square, Hong Kong, roadside signs and billboards",
+ "description": "An independent, cited field guide to signs: how neon works, sign painters and ghost signs, Las Vegas and the Neon Boneyard, Times Square, Hong Kong's neon, motel and roadside signs, billboard laws and the people saving old signs.",
+ "paths": [
+  {
+   "who": "Curious how it glows",
+   "title": "The tube",
+   "blurb": "The gas, the glass, the volts and the bender.",
+   "slugs": [
+    "basics",
+    "neon",
+    "craft"
+   ]
+  },
+  {
+   "who": "Here for the lights",
+   "title": "The strip",
+   "blurb": "Las Vegas, Times Square and Hong Kong.",
+   "slugs": [
+    "vegas",
+    "times",
+    "hongkong"
+   ]
+  },
+  {
+   "who": "On a road trip",
+   "title": "The roadside",
+   "blurb": "Motel signs, pylons, painted walls and ghost signs.",
+   "slugs": [
+    "roadside",
+    "painted",
+    "famous"
+   ]
+  },
+  {
+   "who": "Saving one",
+   "title": "The boneyard",
+   "blurb": "Billboard laws, museums and the people restoring old signs.",
+   "slugs": [
+    "billboards",
+    "saving",
+    "before"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How does a neon sign work?",
+   "a": "A sealed glass tube holds a little noble gas with a metal electrode at each end. A transformer puts 2,000 to 15,000 volts across it and the gas glows. Neon gives orange-red; most other colors come from argon with a drop of mercury, phosphor coatings or colored glass."
+  },
+  {
+   "q": "Who invented the neon sign?",
+   "a": "The French engineer Georges Claude showed neon tubes at the Paris Motor Show in December 1910, and his company sold the first neon advertisement in 1912. The gas itself was found in 1898 by William Ramsay and Morris Travers in London."
+  },
+  {
+   "q": "What was the first neon sign in America?",
+   "a": "The usual answer is a Packard dealer's sign in Los Angeles in 1923, but accounts give two prices and two addresses, air photos point to a later date, and gas-tube signs from 1904 and 1909 came first."
+  },
+  {
+   "q": "What is a ghost sign?",
+   "a": "A faded painted advertisement left on a wall or barn, usually the work of sign painters known as walldogs. Most were painted before a computer-driven vinyl cutter went on sale in 1982 and took over much of the trade."
+  },
+  {
+   "q": "Why is Hong Kong losing its neon signs?",
+   "a": "Building rules that took full effect on December 31, 2010 treat signboards put up without approval as unauthorized. From 2018 to 2022 the city removed or repaired between 2,562 and 4,270 signboards a year. The count covers all signboards, not neon alone."
+  },
+  {
+   "q": "Which US states ban billboards?",
+   "a": "Vermont, Maine, Hawaii and Alaska each have a statewide law against billboards. Everywhere else, the Highway Beautification Act of 1965 sets the federal floor. This is general information, not legal advice."
+  }
+ ]
+}

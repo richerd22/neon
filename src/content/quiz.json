@@ -1,0 +1,146 @@
+[
+ {
+  "q": "What color does pure neon gas glow in a clear tube?",
+  "options": [
+   "Blue",
+   "Orange-red",
+   "Green",
+   "White"
+  ],
+  "answer": 1,
+  "why": "Neon itself gives orange-red. Most other colors come from argon with mercury, phosphor coatings or colored glass.",
+  "section": "basics"
+ },
+ {
+  "q": "How much of the air is neon?",
+  "options": [
+   "18 parts per million",
+   "1 percent",
+   "21 percent",
+   "None - it is made in labs"
+  ],
+  "answer": 0,
+  "why": "Neon makes up 18 parts per million of the air, which is why it took until 1898 to find it.",
+  "section": "basics"
+ },
+ {
+  "q": "What lit most electric signs before neon arrived?",
+  "options": [
+   "Gas flames",
+   "Incandescent bulbs",
+   "Arc lamps",
+   "Fluorescent tubes"
+  ],
+  "answer": 1,
+  "why": "Bulb signs came first: 1,457 bulbs over Madison Square in 1892, and Broadway was the Great White Way before neon showed up.",
+  "section": "before"
+ },
+ {
+  "q": "Where did Georges Claude first show his neon tubes to the public?",
+  "options": [
+   "The 1904 St. Louis Exposition",
+   "Times Square",
+   "The Paris Motor Show in December 1910",
+   "Las Vegas"
+  ],
+  "answer": 2,
+  "why": "Claude lit two 40-foot tubes at the Grand Palais during the Paris Motor Show in December 1910.",
+  "section": "neon"
+ },
+ {
+  "q": "What did Claude Neon charge for a territory franchise in the 1920s?",
+  "options": [
+   "$1,000",
+   "$10,000",
+   "$100,000",
+   "$1 million"
+  ],
+  "answer": 2,
+  "why": "Franchises went for $100,000 a territory until the electrode patent ran out in 1932.",
+  "section": "neon"
+ },
+ {
+  "q": "What was a walldog?",
+  "options": [
+   "A guard dog at a sign shop",
+   "A sign painter who worked high on the side of a building",
+   "A bracket that holds a sign to brick",
+   "A neon transformer"
+  ],
+  "answer": 1,
+  "why": "Walldogs painted the big brick-wall ads. What they left behind is now called a ghost sign.",
+  "section": "painted"
+ },
+ {
+  "q": "What went on sale in 1982 and took most of the sign painters' work?",
+  "options": [
+   "The LED",
+   "The inkjet printer",
+   "A computer-driven vinyl cutter",
+   "Spray paint"
+  ],
+  "answer": 2,
+  "why": "Gerber's SignMaker went on sale in 1982 and its first production run sold out on the first day.",
+  "section": "painted"
+ },
+ {
+  "q": "How were the first Burma-Shave roadside sets laid out?",
+  "options": [
+   "One big billboard",
+   "Six boards planted 100 feet apart",
+   "A painted barn",
+   "A neon arrow"
+  ],
+  "answer": 1,
+  "why": "Six small boards in a row, read one at a time at driving speed. The rhymes came later.",
+  "section": "roadside"
+ },
+ {
+  "q": "Which Hong Kong museum collects the city's neon signs?",
+  "options": [
+   "M+",
+   "Tate Modern",
+   "The Neon Museum",
+   "MoMA"
+  ],
+  "answer": 0,
+  "why": "M+ holds street signs including the Sammy's Kitchen cow, and an archive of neon workshop drawings.",
+  "section": "hongkong"
+ },
+ {
+  "q": "Which four US states have statewide billboard bans?",
+  "options": [
+   "Vermont, Maine, Hawaii and Alaska",
+   "California, Oregon, Washington and Nevada",
+   "Texas, Utah, Idaho and Montana",
+   "New York, New Jersey, Ohio and Florida"
+  ],
+  "answer": 0,
+  "why": "Vermont, Maine, Hawaii and Alaska each have a statewide law against billboards.",
+  "section": "billboards"
+ },
+ {
+  "q": "Which sign did New York City designate a landmark in 2016?",
+  "options": [
+   "The Coca-Cola sign in Times Square",
+   "The Pepsi-Cola sign in Long Island City",
+   "The Domino Sugar sign",
+   "The Nasdaq sign"
+  ],
+  "answer": 1,
+  "why": "The 1940 Pepsi-Cola sign in Long Island City was designated on April 12, 2016.",
+  "section": "saving"
+ },
+ {
+  "q": "What is the National Park Service's five-word advice on old signs?",
+  "options": [
+   "Replace what you cannot repair",
+   "Retain historic signs whenever possible",
+   "Light them or lose them",
+   "Signs belong to the street"
+  ],
+  "answer": 1,
+  "why": "Preservation Brief 25 puts it in five words: \"Retain historic signs whenever possible.\"",
+  "section": "saving"
+ }
+]

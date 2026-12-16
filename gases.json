@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Neon",
+  "color": "Intense orange red (Getty); red (Purdue, Make)",
+  "how": "Pure gas, clear glass",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "name": "Argon",
+  "color": "Dim violet (Getty); blue (NIST)",
+  "how": "Pure gas, clear glass",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "name": "Argon + mercury vapor",
+  "color": "Bright light turquoise blue (Getty); subdued blue (IAEI)",
+  "how": "Gas mix (about 100 mg mercury per unit)",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "name": "Helium",
+  "color": "Faint peach pink (Getty); gold or pale yellow (APS, NIST)",
+  "how": "Pure gas",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "name": "Krypton",
+  "color": "Whitish gray to pale lavender",
+  "how": "Pure gas",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "name": "Xenon",
+  "color": "Cool bluish white (Getty); blue (Purdue)",
+  "how": "Pure gas",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "name": "Carbon dioxide",
+  "color": "White",
+  "how": "Pure gas (Moore tube era)",
+  "source_url": "https://aps.org/apsnews/2015/12/neon-lights"
+ },
+ {
+  "name": "Nitrogen",
+  "color": "White",
+  "how": "Pure gas (Moore tube era)",
+  "source_url": "https://aps.org/apsnews/2015/12/neon-lights"
+ },
+ {
+  "name": "Hydrogen",
+  "color": "Pink-red (NIST); blue-violet (Purdue)",
+  "how": "Pure gas",
+  "source_url": "https://nist.gov/blogs/taking-measure/when-neon-was-new-how-nist-researchers-helped-america-discover-iconic-neon-sign"
+ },
+ {
+  "name": "Argon + mercury in uranium glass",
+  "color": "Green edge",
+  "how": "Colored glass",
+  "source_url": "https://www.getty.edu/publications/neon/a-luminous-history/"
+ },
+ {
+  "name": "Neon in red glass",
+  "color": "Brighter red than in clear glass",
+  "how": "Colored glass",
+  "source_url": "https://iaeimagazine.org/magazine/features/origins-of-neon-light"
+ },
+ {
+  "name": "Red and blue tubing (Paris Opera, 1919)",
+  "color": "Red and blue together (\"couleur Opéra\")",
+  "how": "Two tube colors side by side",
+  "source_url": "https://www.americanheritage.com/neon"
+ },
+ {
+  "name": "Phosphor coating + argon/mercury",
+  "color": "Pink, turquoise, green and many more",
+  "how": "Phosphor excited by mercury ultraviolet",
+  "source_url": "https://iaeimagazine.org/magazine/features/origins-of-neon-light"
+ },
+ {
+  "name": "Rare-earth / halophosphate phosphors",
+  "color": "White or pastel unlit, colored lit",
+  "how": "Phosphor",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "name": "Neon added to argon-mercury (cold climates)",
+  "color": "No visible change; keeps the mercury vaporized",
+  "how": "Gas mix",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ }
+]

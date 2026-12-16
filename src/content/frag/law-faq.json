@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Which US states ban billboards?",
+  "a": "Vermont, Maine, Hawaii and Alaska each have a statewide law against billboards. Hawaii's statute carries history notes from 1965, Vermont's took effect on March 23, 1968, Maine's passed in 1977 and Alaska's voters approved theirs on November 3, 1998.",
+  "section": "billboards"
+ },
+ {
+  "q": "What did the Highway Beautification Act do?",
+  "a": "The 1965 act told states to control outdoor advertising within 660 feet of Interstates and along federal-aid primary highways. States that did not establish effective control by 1968 risked losing 10% of their federal-aid highway funds. A 1985 GAO report counted about 587,000 signs removed and about 172,000 still standing.",
+  "section": "billboards"
+ },
+ {
+  "q": "Did Sao Paulo really ban all outdoor advertising?",
+  "a": "Yes. The Clean City Law banned outdoor advertising from January 1, 2007, and from April 1, 2007, on private property. A business may still carry one sign, sized by its street frontage: up to 1.5 square meters on a frontage under 10 meters.",
+  "section": "billboards"
+ },
+ {
+  "q": "How long does an ad stay on a digital billboard?",
+  "a": "US state rules generally set a minimum of 4 to 10 seconds, with 6 and 8 seconds most common, on an industry chart in a 2012 Caltrans review. Some places require far longer, such as a 60-second minimum in Oakdale, Minnesota.",
+  "section": "billboards"
+ },
+ {
+  "q": "How bright can a digital billboard be at night?",
+  "a": "It depends on the local rule. DarkSky's 2019 guidance recommends night limits of 0 to 160 nits by lighting zone, while the industry guideline is 0.3 foot-candles over ambient light at a set distance. Oakdale, Minnesota, capped signs at 500 nits at night as of a 2012 review.",
+  "section": "billboards"
+ },
+ {
+  "q": "Can a sign be a historic landmark?",
+  "a": "Yes. New York City designated the 1940 Pepsi-Cola sign in Long Island City as an individual landmark on April 12, 2016.",
+  "section": "saving"
+ },
+ {
+  "q": "Is the Citgo sign a Boston landmark?",
+  "a": "Not officially. The Boston Landmarks Commission voted unanimously for designation on November 13, 2018, and Mayor Marty Walsh vetoed it on November 29, 2018, in favor of a private deal to keep the sign in place. The sign was rebuilt from new parts in 2026 and relit on November 19, 2026.",
+  "section": "saving"
+ },
+ {
+  "q": "What does repairing an old neon sign involve?",
+  "a": "Usually a new tube, not new gas. National Park Service Preservation Brief 25 says neon signs fail because a tube, electrode or transformer has broken, and a broken tube has to be remade by a glass bender in the original color.",
+  "section": "saving"
+ }
+]

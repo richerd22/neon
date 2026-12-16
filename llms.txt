@@ -1,0 +1,50 @@
+# The Neon: how signs light up the world - neon, sign painting, Las Vegas, Times Square, Hong Kong, roadside signs and billboards
+
+> An independent, cited field guide to signs: how neon works, sign painters and ghost signs, Las Vegas and the Neon Boneyard, Times Square, Hong Kong's neon, motel and roadside signs, billboard laws and the people saving old signs.
+
+Independent cited field guide, 27,880 words, 219 sources, updated December 2026. Independent. Not affiliated with any museum, sign company, city or brand. Signs and artworks belong to their owners. General information, not legal advice.
+
+## Sections
+- [How a neon sign works](https://neon.cold.fyi/basics/): A neon sign is a sealed glass tube with a little noble gas inside and a metal electrode at each end; a transformer puts 2,000 to 15,000 volts across it and the gas glows. Neon itself gives orange-red, and nearly every other color comes from argon with a drop of mercury, a phosphor coating or colored glass. A tube is bent by hand over a flame, baked clean under vacuum, filled and sealed, and a well-made one runs for decades.
+- [Before neon: the electric sign](https://neon.cold.fyi/before/): Glowing gas tubes are older than neon signs by half a century - Heinrich Geissler built his in 1855 - but the tubes that reached the market were expensive, leaked and needed constant refilling. The electric sign that took over American streets was made of incandescent bulbs: 1,457 of them over Madison Square in 1892, more than 17,000 on one Times Square chewing gum display by 1917. By the time Georges Claude's tubes arrived, Broadway was already the Great White Way.
+- [Georges Claude and the neon boom](https://neon.cold.fyi/neon/): Georges Claude, a French engineer with a liquid-air company and neon to spare, showed his neon tubes in Paris in December 1910, and his company sold the first neon advertisement in 1912. Claude Neon licensed the technology territory by territory at $100,000 a franchise and held most of the American market through the 1920s, until the electrode patent ran out in 1932 and the independents moved in. The famous "first American neon sign," a Packard dealer's in Los Angeles in 1923, is a good story with two prices, two addresses, a date the air photos don't support and at least two earlier rivals.
+- [Sign painters and ghost signs](https://neon.cold.fyi/painted/): Until the 1970s nearly every sign was made by hand, with brushes, chisels and gold leaf, and the painters who worked the big brick walls were called walldogs. A vinyl cutter that went on sale in 1982 took most of that work within a few years, and what the painters left on walls and barns is now called a ghost sign. Photographers, heritage groups and a soft-drink bottler are recording or repainting those walls, and hand lettering has had a revival that a 2012 book and a documentary put on record.
+- [Las Vegas](https://neon.cold.fyi/vegas/): Las Vegas got its look from a handful of sign companies - YESCO, Ad-Art, Federal Sign - and from staff designers such as Betty Willis, who drew the Welcome to Fabulous Las Vegas sign in 1959 and never copyrighted it. The neon spectaculars have mostly given way to LED: the Fremont Street canopy now runs 49.3 million of them, and the Sphere wears about 580,000 square feet of screen. The retired tubes went to the Neon Museum, which has been collecting them since 1996.
+- [Times Square](https://neon.cold.fyi/times/): Times Square is the one place in America where the law makes you put up a lit sign: new buildings on Broadway and Seventh Avenue between 43rd and 50th Streets must carry illuminated, animated signs that stay on until 1:00 a.m. The signs that made the square famous were stunts as much as ads - a news ribbon in 1928, a billboard that blew steam rings every four seconds, a ball that has dropped since 1907 - and since 1999 the stunts have been video.
+- [Hong Kong: the city that is losing its neon](https://neon.cold.fyi/hongkong/): Hong Kong hung neon over its streets for most of a century. Building rules that took full effect on December 31, 2010 treat signboards put up without approval as unauthorized, and from 2018 to 2022 the city removed or repaired between 2,562 and 4,270 of them a year - 3,980 in 2022 alone. The Buildings Department counts signboards, not neon, so nobody has an official number for the neon lost. What survives sits in the M+ museum, in a storage lot in Yuen Long, and in the hands of fewer than 10 working benders.
+- [The roadside: motel signs, Route 66 and the Great Sign](https://neon.cold.fyi/roadside/): Route 66 dates from 1926, and a National Park Service program has helped pay for more than 170 preservation projects along it since 2001, neon motel signs among them. Holiday Inn's Great Sign and Burma-Shave's rhyming boards did the same job for national brands: stop a driver. Many are gone; some have been relit, moved into museums or kept in business.
+- [Famous signs around the world](https://neon.cold.fyi/famous/): The signs people cross a city to photograph are mostly ads that outlived their reason: a 1923 real estate billboard above Los Angeles, a sugar refinery's letters in Brooklyn, a candy company's runner in Osaka. Several are no longer lit the way they were built: Piccadilly Circus lost its last neon in 2011, and the Citgo sign in Boston has run on LEDs since 2005.
+- [The craft today: benders, LED and neon as art](https://neon.cold.fyi/craft/): Glass neon is still made the way it was at the start - a person, a flame and a tube - by a workforce small enough that working benders count their peers in handfuls. LED took much of the sign business: it drew about a third of the power in a utility test and is easier to install. Benders report artists and other customers coming back to glass for its look and because it can be repaired. Artists have used the tube since the 1960s, and one of them co-founded the museum that now teaches the trade.
+- [Billboards and the laws that shape them](https://neon.cold.fyi/billboards/): Outdoor advertising in the US took in $9.46 billion in 2025, and more than a third of that now comes from digital screens. Since 1965 the business has worked inside the Highway Beautification Act, and Vermont, Maine, Hawaii and Alaska have gone further with statewide billboard bans. Everything below is general information, never legal advice.
+- [Saving old signs](https://neon.cold.fyi/saving/): A sign can be a legal landmark: New York designated the 1940 Pepsi-Cola sign in 2016. Boston's Landmarks Commission voted unanimously to do the same for the Citgo sign in 2018, the mayor vetoed it in favor of a private deal, and in 2026 the sign was rebuilt from new parts, 30 feet higher and 120 feet farther east, and relit on November 19. Under the big cases sit five words of National Park Service advice: "Retain historic signs whenever possible."
+
+## Tools and data
+- Famous signs around the world: where they are and what became of them: https://neon.cold.fyi/signs/ (data https://neon.cold.fyi/signs.json)
+- Neon sign colors: which gas, coating or glass makes which color: https://neon.cold.fyi/gases/ (data https://neon.cold.fyi/gases.json)
+- Sign museums and neon collections around the world: https://neon.cold.fyi/museums/ (data https://neon.cold.fyi/museums.json)
+- Sign and billboard laws around the world: https://neon.cold.fyi/laws/ (data https://neon.cold.fyi/laws.json)
+- https://neon.cold.fyi/sections.json, https://neon.cold.fyi/sources.json, https://neon.cold.fyi/timeline.json
+- Everything on one page: https://neon.cold.fyi/all/
+
+## Sister guides
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

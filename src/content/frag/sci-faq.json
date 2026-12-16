@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How does a neon sign work?",
+  "a": "A transformer puts 2,000 to 15,000 volts across a sealed glass tube of low-pressure noble gas. Electrons knocked loose by the voltage excite the gas atoms, which give off light as they settle back.",
+  "section": "basics"
+ },
+ {
+  "q": "Why is neon light red-orange?",
+  "a": "Neon's brightest visible emission lines are yellow, orange and red, and the eye adds them up. Each gas has its own lines, so each has its own color.",
+  "section": "basics"
+ },
+ {
+  "q": "How do neon signs make blue or green?",
+  "a": "Blue comes from argon with a drop of mercury. Most other colors come from a phosphor coating excited by the mercury's ultraviolet light, or from colored glass.",
+  "section": "neon"
+ },
+ {
+  "q": "Do neon signs contain mercury?",
+  "a": "True red neon has none. Most other colors use argon with a small amount of mercury, and the EPA lists neon lights among mercury-containing lamps that should go to a mercury recycler. This is general information, not advice for a particular sign.",
+  "section": "basics"
+ },
+ {
+  "q": "How long does a neon sign last?",
+  "a": "Decades. Estimates run from up to 20 years before tubes go flat to several decades, sometimes up to a century, before components need replacing. Tubes can be repaired and refilled.",
+  "section": "basics"
+ },
+ {
+  "q": "Who invented the neon sign?",
+  "a": "The French engineer Georges Claude showed neon tube lighting at the Paris Motor Show in December 1910, and his company sold the first neon advertising sign in 1912. In the US, glowing gas signs were shown in St. Louis in 1904 and a small neon sign was made for the Ingersoll Watch Company in 1909.",
+  "section": "neon"
+ },
+ {
+  "q": "What was the first neon sign in America?",
+  "a": "The usual answer is a pair of Packard signs bought by Earle C. Anthony for Los Angeles in 1923, but accounts give two prices and two addresses, and air photos show no new billboard at the site until 1925. Gas signs shown in St. Louis in 1904 and an Ingersoll Watch sign made in 1909 came earlier.",
+  "section": "neon"
+ },
+ {
+  "q": "Why is Broadway called the Great White Way?",
+  "a": "The earliest known use is a February 3, 1902, newspaper column written after a snowstorm, borrowing the title of a 1901 book. The name is often credited to the sign maker O.J. Gude and Broadway's lights; the etymologist Barry Popik's citations credit the newspaperman Shep Friedman.",
+  "section": "before"
+ }
+]

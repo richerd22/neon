@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Signboard Control System",
+  "definition": "The Hong Kong Buildings Department's framework for existing unauthorized signboards: programmed enforcement, regular surveys and a validation scheme.",
+  "section": "hongkong",
+  "source_url": "https://www.bd.gov.hk/en/building-works/signboards/signboard-control-system/index.html"
+ },
+ {
+  "term": "Minor Works Control System",
+  "definition": "Hong Kong's route for certain small, lower-risk building works, signboards included, to go ahead without prior Buildings Department approval; fully in force since December 31, 2010.",
+  "section": "hongkong",
+  "source_url": "https://www.bd.gov.hk/en/building-works/signboards/signboard-control-system/index.html"
+ },
+ {
+  "term": "Designated Exempted Works",
+  "definition": "Signboard works in Hong Kong that need neither Buildings Department approval nor a professional appointment.",
+  "section": "hongkong",
+  "source_url": "https://www.bd.gov.hk/en/building-works/signboards/signboard-control-system/index.html"
+ },
+ {
+  "term": "Signboard Validation Scheme",
+  "definition": "A voluntary Hong Kong scheme, running since 2013, that lets qualifying unauthorized signboards stay up after validation, with safety inspection and certification every five years.",
+  "section": "hongkong",
+  "source_url": "https://www.info.gov.hk/gia/general/202307/05/P2023070500225.htm"
+ },
+ {
+  "term": "Removal order",
+  "definition": "A notice under section 24(2)(c) of Hong Kong's Buildings Ordinance requiring an unauthorized signboard to come down.",
+  "section": "hongkong",
+  "source_url": "https://www.bd.gov.hk/en/building-works/signboards/signboard-control-system/index.html"
+ },
+ {
+  "term": "Dangerous Structure Removal Notice",
+  "definition": "A notice under section 105(1) of Hong Kong's Public Health and Municipal Services Ordinance, used for dangerous or abandoned signboards.",
+  "section": "hongkong",
+  "source_url": "https://www.bd.gov.hk/en/building-works/signboards/signboard-control-system/index.html"
+ },
+ {
+  "term": "Large Scale Operations",
+  "definition": "The Buildings Department's yearly signboard operations on target streets, carried out since 2014.",
+  "section": "hongkong",
+  "source_url": "https://www.info.gov.hk/gia/general/202307/05/P2023070500225.htm"
+ },
+ {
+  "term": "Intangible Cultural Heritage Inventory",
+  "definition": "Hong Kong's list of more than 500 heritage items, into which neon-tube-making techniques were inscribed in 2024.",
+  "section": "hongkong",
+  "source_url": "https://www.chinadailyhk.com/hk/article/640295"
+ },
+ {
+  "term": "Exhausted glass tube",
+  "definition": "The glass tube that holds neon or argon gas; the term the M+ catalog uses in its materials lists.",
+  "section": "hongkong",
+  "source_url": "https://www.mplus.org.hk/en/collection/objects/neon-sign-sammys-kitchen-204-206-queens-road-west-sai-ying-pun-hong-kong-2015304/"
+ },
+ {
+  "term": "Die-cut characters",
+  "definition": "Sign characters cut from sheet metal; the Kai Kee mahjong sign has six, read right to left beneath a rooster.",
+  "section": "hongkong",
+  "source_url": "https://audioguide.mplus.org.hk/en/locations/neon-sign-for-kai-kee-mahjong-parlour-kwun-tong-branch/"
+ },
+ {
+  "term": "Gas-discharge light",
+  "definition": "Light made by passing current through a gas; neon is a cold-cathode source, with no filament.",
+  "section": "craft",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "term": "Transformer",
+  "definition": "The device that steps power up to 2,000 to 15,000 V for a neon tube; magnetic ones weigh 10 to 20 lb, electronic ones (from the 1980s) usually under 2 lb.",
+  "section": "craft",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "term": "Lead glass",
+  "definition": "Neon tubing glass with about 30% lead, phased out by manufacturers in the 1990s.",
+  "section": "craft",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "term": "Ribbon burner",
+  "definition": "One of the three burners used to heat tube for bending, taught alongside the crossfire and hand torch in the Museum of Neon Art's course.",
+  "section": "craft",
+  "source_url": "https://store.neonmona.org/products/bend-blow-glow-saturdays-10-3-26-11-21-26"
+ },
+ {
+  "term": "Crossfire",
+  "definition": "One of the three burners used to heat glass tube, taught alongside the ribbon burner and hand torch in the Museum of Neon Art's course.",
+  "section": "craft",
+  "source_url": "https://store.neonmona.org/products/bend-blow-glow-saturdays-10-3-26-11-21-26"
+ },
+ {
+  "term": "LED neon",
+  "definition": "Flexible plastic lit by a semiconductor light source, made to imitate glass neon.",
+  "section": "craft",
+  "source_url": "https://www.getty.edu/publications/neon/chapter-01/"
+ },
+ {
+  "term": "Faux neon",
+  "definition": "The sign trade's name for LED products that imitate glass neon.",
+  "section": "craft",
+  "source_url": "https://signsofthetimes.com/GettingToKnowNeon"
+ },
+ {
+  "term": "Cold cathode",
+  "definition": "A type of lamp that California's Title 24 sign rules list together with neon.",
+  "section": "craft",
+  "source_url": "https://www.energycodeace.com/site/custom/public/reference-ace-2019/Documents/74signlightingenergyrequirements.htm"
+ },
+ {
+  "term": "Channel letters",
+  "definition": "The letters that spell out a store's or business's name on a sign, traditionally lit by neon; the subject of Southern California Edison's neon versus LED power test.",
+  "section": "craft",
+  "source_url": "https://etcc-ca.com/sites/default/files/reports/et06.12_led_channel_letter_lighting_report.pdf"
+ }
+]

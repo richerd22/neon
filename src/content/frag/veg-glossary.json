@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Spectacular",
+  "definition": "Sign-trade word for a large, showy animated sign; YESCO calls its Stardust work a \"neon spectacular.\"",
+  "section": "vegas",
+  "source_url": "https://www.yesco.com/about-us/history/"
+ },
+ {
+  "term": "YESCO",
+  "definition": "Young Electric Sign Company, founded in Ogden, Utah, on March 20, 1920, as the Thomas Young Sign Company; in Las Vegas since the 1930s.",
+  "section": "vegas",
+  "source_url": "https://www.yesco.com/about-us/history/"
+ },
+ {
+  "term": "Pylon",
+  "definition": "A tall freestanding roadside sign, such as the Stardust pylon Paul Miller of Ad-Art added in 1968.",
+  "section": "vegas",
+  "source_url": "https://www.neonmuseum.org/the-collection/blog/designs-decoded-technical-drawings-from-federal-heath"
+ },
+ {
+  "term": "Super-pylon",
+  "definition": "An extra-tall pylon; the Frontier's was described as the world's tallest sign in 1967.",
+  "section": "vegas",
+  "source_url": "https://www.neonmuseum.org/the-collection/blog/designs-decoded-technical-drawings-from-federal-heath"
+ },
+ {
+  "term": "Atomic lettering",
+  "definition": "The jagged letter style of the Stardust sign, replaced with Futura in the early 1990s.",
+  "section": "vegas",
+  "source_url": "https://www.neonmuseum.org/the-collection/blog/designs-decoded-technical-drawings-from-federal-heath"
+ },
+ {
+  "term": "Boneyard",
+  "definition": "The Neon Museum's outdoor yard of retired Las Vegas signs, formally the Neon Boneyard.",
+  "section": "vegas",
+  "source_url": "https://www.neonmuseum.org/about/"
+ },
+ {
+  "term": "Scenic Byway Project",
+  "definition": "The Neon Museum's program of restored signs installed along Las Vegas Boulevard as public art.",
+  "section": "vegas",
+  "source_url": "https://neonmuseum.org/las-vegas-boulevard-scenic-byway-project"
+ },
+ {
+  "term": "Viva Vision",
+  "definition": "The name given to the Fremont Street Experience canopy display when it was converted to LEDs in 2004.",
+  "section": "vegas",
+  "source_url": "https://signsofthetimes.com/night-lights/"
+ },
+ {
+  "term": "Nit",
+  "definition": "A unit of screen brightness; the 2019 Fremont Street canopy reaches 5,000 nits.",
+  "section": "vegas",
+  "source_url": "https://cdcgaming.com/fremont-street-experience-unveils-32-million-renovation-of-downtown-vegas-25-year-old-canopy/"
+ },
+ {
+  "term": "Exosphere",
+  "definition": "The LED-covered exterior of the Sphere in Las Vegas, fully lit on July 4, 2023.",
+  "section": "vegas",
+  "source_url": "https://www.npr.org/2023/07/06/1186261201/sphere-las-vegas-venue"
+ },
+ {
+  "term": "Puck",
+  "definition": "One of about 1.2 million round LED lights on the Sphere's exterior, each holding 48 diodes.",
+  "section": "vegas",
+  "source_url": "https://www.npr.org/2023/07/06/1186261201/sphere-las-vegas-venue"
+ },
+ {
+  "term": "LUTS",
+  "definition": "\"Light Unit Times Square,\" the measure New York City's zoning text uses to set minimum sign brightness in Times Square.",
+  "section": "times",
+  "source_url": "https://zr.planning.nyc.gov/article-viii/chapter-1/81-732"
+ },
+ {
+  "term": "LUTS meter",
+  "definition": "The instrument the zoning text specifies for measuring Times Square sign brightness: an illuminance meter attached to a 35-millimeter single-lens reflex camera body, lens set at f/11.",
+  "section": "times",
+  "source_url": "https://zr.planning.nyc.gov/article-viii/chapter-1/81-732"
+ },
+ {
+  "term": "Motograph News Bulletin",
+  "definition": "The formal name of the Times Tower's news zipper, first lit in 1928.",
+  "section": "times",
+  "source_url": "https://old.skyscraper.org/EXHIBITIONS/TIMES_SQUARE/nw_times.php"
+ },
+ {
+  "term": "Theater Subdistrict",
+  "definition": "The Midtown zoning area whose rules include the Times Square signage requirements.",
+  "section": "times",
+  "source_url": "https://zr.planning.nyc.gov/article-viii/chapter-1/81-732"
+ },
+ {
+  "term": "Electrically animated",
+  "definition": "Zoning term for a sign whose lights change; 20% of each required Times Square sign must be continuously electrically animated, or 50% mechanically animated.",
+  "section": "times",
+  "source_url": "https://zr.planning.nyc.gov/article-viii/chapter-1/81-732"
+ },
+ {
+  "term": "Zipper",
+  "definition": "A band of moving text in lights; the original, the Motograph News Bulletin, circled the Times Tower from 1928 with 14,800 bulbs in a band 380 feet long.",
+  "section": "times",
+  "source_url": "https://old.skyscraper.org/EXHIBITIONS/TIMES_SQUARE/nw_times.php"
+ },
+ {
+  "term": "Dim-out",
+  "definition": "The wartime dimming of New York's lights from 1942, which darkened Times Square's signs.",
+  "section": "times",
+  "source_url": "https://www.smithsonianmag.com/smart-news/times-square-look-one-man-180963032/"
+ },
+ {
+  "term": "3D robotic billboard",
+  "definition": "Guinness World Records' category for the Coca-Cola sign in Times Square, whose LED cubes extend up to 1.52 meters.",
+  "section": "times",
+  "source_url": "https://guinnessworldrecords.com/world-records/484946-first-3d-robotic-billboard"
+ },
+ {
+  "term": "Hollywoodland",
+  "definition": "The original 1923 wording of the Hollywood Sign, a $21,000 billboard for a real estate development.",
+  "section": "famous",
+  "source_url": "https://www.hollywoodsign.org/history-timeline"
+ }
+]
