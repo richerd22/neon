@@ -1,0 +1,118 @@
+{
+ "name": "The Neon",
+ "titles": {
+  "before": "Electric signs before neon: Heinz pickle, Great White Way",
+  "billboards": "Billboards and the laws that limit them",
+  "craft": "Neon today: benders, LED flex and neon art",
+  "famous": "Famous signs: Hollywood, Citgo, Glico, Piccadilly Circus",
+  "hongkong": "Why Hong Kong is losing its neon signs",
+  "neon": "Georges Claude and the first neon signs",
+  "painted": "Sign painters, walldogs and ghost signs",
+  "roadside": "Motel signs, Route 66 and the Holiday Inn Great Sign",
+  "saving": "How old neon signs are saved and restored",
+  "times": "The history of Times Square's signs",
+  "vegas": "Las Vegas signs: who designed them and where they went"
+ },
+ "noticed": [
+  [
+   "It's buzzing",
+   "/basics/#how-many-volts-does-a-neon-sign-use"
+  ],
+  [
+   "There's a faded ad on that brick wall",
+   "/painted/#what-is-a-ghost-sign-and-who-is-recording-them"
+  ],
+  [
+   "That's not real neon",
+   "/craft/#what-is-the-difference-between-neon-and-led-neon-flex"
+  ],
+  [
+   "The sign used to say something longer",
+   "/famous/#why-did-the-hollywood-sign-say-hollywoodland"
+  ],
+  [
+   "It blew smoke rings",
+   "/times/#how-did-the-camel-sign-blow-smoke-rings"
+  ],
+  [
+   "Every barn says Mail Pouch",
+   "/painted/#what-are-the-mail-pouch-barns"
+  ],
+  [
+   "A giant man holding a muffler",
+   "/roadside/#what-is-a-muffler-man"
+  ],
+  [
+   "Why is it always red?",
+   "/basics/#why-is-neon-light-red-orange"
+  ],
+  [
+   "This state has no billboards",
+   "/billboards/#which-us-states-ban-billboards"
+  ],
+  [
+   "The motel sign is bigger than the motel",
+   "/roadside/#why-were-motel-signs-so-big-and-bright"
+  ],
+  [
+   "They took the cow down",
+   "/hongkong/#where-is-the-sammy-s-kitchen-neon-cow-now"
+  ],
+  [
+   "The billboard is brighter than the moon",
+   "/billboards/#how-bright-are-digital-billboards-allowed-to-be-at-night"
+  ]
+ ],
+ "headings": {
+  "saving": {
+   "which-other-signs-have-been-rebuilt-relit-or-converted-to-stay-up": "Which other old signs have been rebuilt or relit?"
+  }
+ },
+ "also": {
+  "saving": {
+   "is-the-citgo-sign-a-boston-landmark": "boston fenway kenmore"
+  }
+ },
+ "nextdoor": {
+  "times": [
+   {
+    "at": "when-did-the-new-year-s-eve-ball-first-drop",
+    "name": "The Countdown",
+    "url": "https://countdown.cold.fyi/midnight/#when-did-the-first-ball-drop-in-times-square",
+    "text": "When did the first ball drop in Times Square?"
+   }
+  ],
+  "painted": [
+   {
+    "at": "what-is-a-ghost-sign-and-who-is-recording-them",
+    "name": "Street Code",
+    "url": "https://streetcode.cold.fyi/sidewalks/#what-are-the-faded-painted-ads-on-old-brick-walls",
+    "text": "What are the faded painted ads on old brick walls?"
+   }
+  ],
+  "billboards": [
+   {
+    "at": "which-us-states-ban-billboards",
+    "name": "The Exit",
+    "url": "https://exit.cold.fyi/look/#how-do-sign-codes-shape-the-exit",
+    "text": "How do sign codes shape the exit?"
+   }
+  ],
+  "roadside": [
+   {
+    "at": "what-was-the-holiday-inn-great-sign",
+    "name": "The Exit",
+    "url": "https://exit.cold.fyi/hotels/#how-did-holiday-inn-start",
+    "text": "How did Holiday Inn start?"
+   }
+  ],
+  "vegas": [
+   {
+    "at": "how-many-leds-are-on-the-sphere",
+    "name": "The Screen",
+    "url": "https://screen.cold.fyi/stage/#how-big-is-the-sphere-screen-in-las-vegas",
+    "text": "How big is the Sphere screen in Las Vegas?"
+   }
+  ]
+ }
+}
